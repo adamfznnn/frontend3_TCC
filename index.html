@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Aplikasi Notes</h1>
+
+    <form id="note-form">
+      <input type="hidden" id="note-id">
+
+      <label for="judul">Judul</label>
+      <input id="judul" type="text" placeholder="Masukkan judul catatan" required>
+
+      <label for="isi">Isi Catatan</label>
+      <textarea id="isi" rows="4" placeholder="Masukkan isi catatan"></textarea>
+
+      <button type="submit">Simpan Catatan</button>
+    </form>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th width="5%">No</th>
+            <th width="25%">Judul</th>
+            <th width="40%">Isi</th>
+            <th width="15%">Tanggal</th>
+            <th width="15%" colspan="2">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="table-notes"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>
